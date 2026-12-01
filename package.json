@@ -1,0 +1,25 @@
+{
+  "name": "shipping-cost-unit-testing",
+  "version": "1.0.0",
+  "description": "Mocha and Chai unit tests for a shipping cost calculator",
+  "main": "src/shipping.js",
+  "scripts": {
+    "test": "mocha \"test/**/*.test.js\"",
+    "coverage": "c8 --reporter=text --reporter=html npm test",
+    "coverage:check": "c8 check-coverage --lines 100 --functions 100 --branches 100"
+  },
+  "keywords": [
+    "javascript",
+    "unit-testing",
+    "mocha",
+    "chai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "c8": "^10.1.3",
+    "chai": "^4.4.1",
+    "mocha": "^11.0.1"
+  }
+}
