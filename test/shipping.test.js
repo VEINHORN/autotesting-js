@@ -1,5 +1,5 @@
-const { expect } = require("chai");
-const { calculateShippingCost } = require("../src/shipping");
+import { expect } from "chai";
+import { calculateShippingCost } from "../src/shipping.js";
 
 describe("calculateShippingCost", () => {
   let standardDelivery;
