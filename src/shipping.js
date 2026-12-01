@@ -1,4 +1,4 @@
-function calculateShippingCost(weightKg, distanceKm, express = false) {
+export function calculateShippingCost(weightKg, distanceKm, express = false) {
   const validWeight = Number.isFinite(weightKg)
     && weightKg > 0
     && weightKg <= 30;
@@ -16,5 +16,3 @@ function calculateShippingCost(weightKg, distanceKm, express = false) {
 
   return Number(finalPrice.toFixed(2));
 }
-
-module.exports = { calculateShippingCost };

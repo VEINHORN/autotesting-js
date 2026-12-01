@@ -1,0 +1,29 @@
+image: node:20
+
+cache:
+  paths:
+    - .npm/
+
+before_script:
+  - npm ci --cache .npm --prefer-offline
+
+stages:
+  - lint
+  - test
+
+lint_code:
+  stage: lint
+  script:
+    - npm run lint
+
+run_tests:
+  stage: test
+  script:
+    - npm run coverage
+    - npm run coverage:check
+  artifacts:
+    when: always
+    paths:
+      - coverage/
+      - mochawesome-report/
+    expire_in: 1 week
